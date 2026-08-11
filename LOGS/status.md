@@ -1,0 +1,1 @@
+My favorite joke is funny.
